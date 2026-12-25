@@ -8,4 +8,3 @@ npm run dev
 <hr>
 yarn<br />
 yarn dev
-(maybe archived)
